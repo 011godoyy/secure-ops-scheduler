@@ -1,0 +1,15 @@
+node_modules
+node_modules.partial/
+.tools
+.secrets
+dist
+target
+.env
+.env.*
+!.env.example
+*.log
+*.local
+src-tauri/target
+src-tauri/gen
+supabase/.branches
+supabase/.temp
